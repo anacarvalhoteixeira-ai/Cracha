@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crachá</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <section class="formulario">
+            <h1>Crachá</h1>
+
+            <div class="campo">
+                <label>Nome</label>
+                <input type="text" id="input-nome" placeholder="Digite seu nome">
+            </div>
+
+            <div class="campo">
+                <label>Cargo</label>
+                <input type="text" id="input-cargo" placeholder="Digite seu cargo">
+            </div>
+
+            <div class="campo">
+                <label>Departamento</label>
+                <select id="input-departamento">
+                    <option value="">Selecione</option>
+                    <option value="Design">Design</option>
+                    <option value="Desenvolvimento">Desenvolvimento</option>
+                </select>
+            </div>
+
+            <button id="btn-gerar">Gerar Crachá</button>
+        </section>
+
+        <section class="visualizacao">
+            <div id="badge">
+                <h2 id="badge-nome"></h2>
+                <p id="badge-cargo"></p>
+                <p id="badge-departamento"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
